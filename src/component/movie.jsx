@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
-import Card from "./Card"; // Importing Card component with default import
+import Card from "./card"; 
 
 export const Movie = ({ imdbID }) => {
   const [data, setData] = useState(null);
